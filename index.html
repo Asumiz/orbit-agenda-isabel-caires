@@ -11,10 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#f6f1e7; --bg2:#fbf8f1; --panel:#fffdf8; --panel2:#efe7d8;
-    --line:#e3d9c6; --line2:#cfc2a8;
-    --cream:#2f3a30; --muted:#5f6b5e; --faint:#7d8779;
-    --brass:#6f8f6a; --brass2:#4e6d4a; --brass-ink:#ffffff;
+    --bg:#f8f3e8; --bg2:#fbf8f1; --panel:#fffdf6; --panel2:#efe7d8;
+    --line:#e6dcc4; --line2:#cfc2a8;
+    --cream:#27392e; --muted:#5d6f60; --faint:#8a947f;
+    --brass:#7d8f57; --brass2:#5f7340; --brass-ink:#ffffff;
     --red:#b4654a; --green:#5f8f5e; --wa:#075e54; --wa2:#128c7e; --wa-bg:#0b141a; --wa-bubble:#005c4b; --wa-in:#1f2c34;
     --radius:16px;
   }
@@ -22,7 +22,7 @@
   html{-webkit-text-size-adjust:100%}
   body{
     margin:0; background:
-      radial-gradient(900px 500px at 85% -10%, rgba(125,155,118,.20), transparent 60%),
+      radial-gradient(900px 500px at 85% -10%, rgba(185,151,91,.20), transparent 60%),
       radial-gradient(700px 500px at -10% 110%, rgba(212,190,150,.28), transparent 60%),
       var(--bg);
     color:var(--cream); font-family:"Archivo",system-ui,sans-serif;
@@ -86,7 +86,7 @@
 
   .svc{display:flex;gap:14px;width:100%;text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:10px;color:var(--cream);align-items:center;min-height:44px}
   .svc:hover{border-color:var(--line2)}
-  .svc.sel{border-color:var(--brass);background:linear-gradient(180deg,rgba(125,155,118,.16),rgba(125,155,118,.05))}
+  .svc.sel{border-color:var(--brass);background:linear-gradient(180deg,rgba(185,151,91,.16),rgba(185,151,91,.05))}
   .svc .ic{width:46px;height:46px;flex:0 0 auto;border-radius:12px;background:var(--panel2);border:1px solid var(--line);display:grid;place-items:center;color:var(--brass2)}
   .svc .grow{flex:1;min-width:0}
   .svc .name{font-weight:800;font-size:16px}
@@ -100,7 +100,7 @@
   .day{border:1.5px solid var(--line);background:var(--panel);color:var(--cream);border-radius:12px;padding:9px 2px 8px;text-align:center;min-height:58px}
   .day small{display:block;color:var(--faint);font-size:10.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
   .day b{display:block;font-size:17px;margin-top:2px}
-  .day.sel{border-color:var(--brass);background:rgba(125,155,118,.18)}
+  .day.sel{border-color:var(--brass);background:rgba(185,151,91,.18)}
   .day.sel small{color:var(--brass2)}
   .day:disabled{opacity:.38;cursor:not-allowed}
   .day .closed{display:block;font-size:9px;color:var(--faint);margin-top:1px}
@@ -125,7 +125,7 @@
   .inp::placeholder{color:var(--faint)}
   .inp.err{border-color:var(--red)}
   .err-msg{color:#a84a32;font-size:13px;margin:-8px 0 14px;display:none}
-  .no-signup{display:flex;gap:9px;align-items:flex-start;color:var(--muted);font-size:13px;line-height:1.5;background:rgba(111,143,106,.12);border:1px solid rgba(111,143,106,.40);border-radius:12px;padding:12px 14px;margin-bottom:16px}
+  .no-signup{display:flex;gap:9px;align-items:flex-start;color:var(--muted);font-size:13px;line-height:1.5;background:rgba(125,143,87,.12);border:1px solid rgba(125,143,87,.40);border-radius:12px;padding:12px 14px;margin-bottom:16px}
 
   .cta{width:100%;min-height:56px;border:0;border-radius:14px;background:var(--brass);color:var(--brass-ink);font-weight:800;font-size:16.5px}
   .cta:hover{background:var(--brass2)}
@@ -135,7 +135,7 @@
   .back:hover{color:var(--cream)}
 
   .success{text-align:center;padding-top:14px}
-  .success .check{width:84px;height:84px;margin:6px auto 0;border-radius:50%;background:rgba(111,143,106,.16);border:2px solid var(--green);display:grid;place-items:center;color:#4e7a4a}
+  .success .check{width:84px;height:84px;margin:6px auto 0;border-radius:50%;background:rgba(125,143,87,.16);border:2px solid var(--green);display:grid;place-items:center;color:#4e7a4a}
   .success h3{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:33px;letter-spacing:.4px;margin:16px 0 4px}
   .success p{color:var(--muted);font-size:14.5px;line-height:1.6;margin:0 0 18px}
   .success .summary{text-align:left}
@@ -161,7 +161,7 @@
   .oday small{display:block;color:var(--faint);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
   .oday b{display:block;font-size:15px;margin-top:2px}
   .oday em{display:block;font-style:normal;color:var(--brass2);font-size:11.5px;margin-top:2px}
-  .oday.sel{border-color:var(--brass);background:rgba(125,155,118,.18)}
+  .oday.sel{border-color:var(--brass);background:rgba(185,151,91,.18)}
   .oday:disabled{opacity:.38;cursor:not-allowed}
 
   .agenda{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}
@@ -179,9 +179,9 @@
   .row-item.blocked{background:repeating-linear-gradient(45deg,transparent 0 12px,rgba(47,58,48,.045) 12px 24px)}
   .row-item.blocked .who{color:var(--muted)}
   .row-item.is-new{animation:flash 2.2s ease}
-  @keyframes flash{0%,60%{background:rgba(125,155,118,.28)}100%{background:transparent}}
+  @keyframes flash{0%,60%{background:rgba(185,151,91,.28)}100%{background:transparent}}
   .chip{font-size:10.5px;font-weight:800;letter-spacing:.5px;padding:3px 9px;border-radius:999px;text-transform:uppercase}
-  .chip.ok{background:rgba(111,143,106,.18);color:#3e6b3a;border:1px solid rgba(111,143,106,.50)}
+  .chip.ok{background:rgba(125,143,87,.18);color:#3e6b3a;border:1px solid rgba(125,143,87,.50)}
   .chip.wait{background:rgba(201,165,107,.20);color:#7a5c2e;border:1px solid rgba(201,165,107,.55)}
   .chip.done{background:var(--panel2);color:var(--muted);border:1px solid var(--line2)}
   .chip.bad{background:rgba(180,101,74,.16);color:#a84a32;border:1px solid rgba(180,101,74,.5)}
@@ -189,7 +189,7 @@
   .row-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
   .mini{min-height:38px;padding:8px 13px;border-radius:9px;border:1px solid var(--line2);background:var(--panel2);color:var(--cream);font-size:13px;font-weight:700}
   .mini:hover{border-color:var(--brass)}
-  .mini.good{border-color:rgba(111,143,106,.60);color:#3e6b3a}
+  .mini.good{border-color:rgba(125,143,87,.60);color:#3e6b3a}
   .mini.danger{color:#a84a32}
   .mini:disabled{opacity:.4;cursor:not-allowed}
 
@@ -211,13 +211,13 @@
   .dash-note b{color:var(--muted)}
   .dash-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
   .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
-  .kpi.hero{border-color:rgba(111,143,106,.60);background:linear-gradient(180deg,rgba(125,155,118,.18),rgba(125,155,118,.04))}
+  .kpi.hero{border-color:rgba(125,143,87,.60);background:linear-gradient(180deg,rgba(185,151,91,.18),rgba(185,151,91,.04))}
   .kpi .lbl{color:var(--muted);font-size:12.5px;font-weight:700}
   .kpi b{display:block;font-size:26px;line-height:1.1;margin-top:5px}
   .kpi.hero b{color:var(--brass2);font-size:29px}
   .kpi .sub{color:var(--faint);font-size:12px;margin-top:7px;line-height:1.5}
   .delta{display:inline-block;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;margin-top:8px;white-space:nowrap}
-  .delta.up{background:rgba(111,143,106,.18);color:#3e6b3a;border:1px solid rgba(111,143,106,.50)}
+  .delta.up{background:rgba(125,143,87,.18);color:#3e6b3a;border:1px solid rgba(125,143,87,.50)}
   .delta.down{background:rgba(180,101,74,.16);color:#a84a32;border:1px solid rgba(180,101,74,.5)}
   .dash-panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px;margin-bottom:14px}
   .dash-panel h3{margin:0;font-size:16.5px}
@@ -225,7 +225,7 @@
   .chart{display:flex;align-items:flex-end;gap:10px;height:190px}
   .chart .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
   .chart .val{font-size:12.5px;font-weight:800;color:var(--cream);white-space:nowrap;margin-bottom:6px}
-  .chart .bar{width:100%;max-width:58px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#b3c6a9,#93ad89);border:1px solid rgba(111,143,106,.40);border-bottom:0;min-height:6px}
+  .chart .bar{width:100%;max-width:58px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#b3c6a9,#93ad89);border:1px solid rgba(125,143,87,.40);border-bottom:0;min-height:6px}
   .chart .col.best .bar{background:linear-gradient(180deg,#55734f,#7d9b76);border-color:#55734f}
   .chart .col.best .val{color:var(--brass2)}
   .chart .col.today .bar{outline:2px solid rgba(85,115,79,.75);outline-offset:2px}
@@ -322,6 +322,20 @@
     .row-item .time{flex-basis:50px;font-size:15px}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+  /* fotos reais do estabelecimento */
+  .brand .mark,.shop-head .mark{overflow:hidden;padding:0}
+  .brand .mark img,.shop-head .mark img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+  .shop-cover{margin:2px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--line2)}
+  .shop-cover img{width:100%;height:190px;object-fit:cover;display:block}
+  .galeria{margin:16px 0 2px;text-align:left}
+  .galeria h3{font-size:12.5px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+  .galeria .faixa{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  .galeria .faixa::-webkit-scrollbar{display:none}
+  .galeria figure{margin:0;flex:0 0 31%}
+  .galeria img{width:100%;height:104px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block}
+  .galeria figcaption{font-size:11px;color:var(--faint);margin-top:4px;line-height:1.35}
+  .fotos-nota{font-size:11px;color:var(--faint);margin-top:6px}
 </style>
 </head>
 <body>
@@ -329,9 +343,7 @@
 <div class="shell">
   <div class="topbar">
     <div class="brand">
-      <div class="mark" aria-hidden="true">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4e6d4a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.5 0-7.5-3-7.5-8.5C4.5 7 8 3.5 19.5 3c.5 11-3 18-7.5 18z"/><path d="M12 21c0-6 2.5-11 7-14.5"/></svg>
-      </div>
+      <div class="mark" aria-hidden="true"><img src="assets/perfil.jpg" alt="Foto de perfil real de Isabel Caires no Instagram @belkayres"></div>
       <div>
         <h1>Isabel <span>Caires</span></h1>
         <p>Protótipo Orbit Agenda · Terapia | Estética · @belkayres · Jardim Audir, Barueri</p>
@@ -360,10 +372,9 @@
           </div>
           <div class="scroll" id="client-scroll">
 
+            <div class="shop-cover"><img src="assets/capa.jpg" alt="Espaço Saúde e Beleza, da Isabel Caires"></div>
             <div class="shop-head">
-              <div class="mark" aria-hidden="true">
-                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4e6d4a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.5 0-7.5-3-7.5-8.5C4.5 7 8 3.5 19.5 3c.5 11-3 18-7.5 18z"/><path d="M12 21c0-6 2.5-11 7-14.5"/></svg>
-              </div>
+              <div class="mark" aria-hidden="true"><img src="assets/perfil.jpg" alt="Foto de perfil real de Isabel Caires no Instagram @belkayres"></div>
               <h2>Isabel <span>Caires</span></h2>
               <div class="sub">Terapia | Estética — Jardim Audir, Barueri<br>Rua Terça, 181 · @belkayres</div>
               <div class="hours">Seg a sex · 8h às 19h &nbsp;|&nbsp; Sáb · 8h às 17h<br>Dom · fechado</div>
@@ -372,6 +383,7 @@
               <svg width="16" height="16" viewBox="0 0 24 24" fill="#7d9b76"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
             </div>
 
+            <div class="galeria"><h3>Conheça a casa</h3><div class="faixa"><figure><img src="assets/galeria-1.jpg" alt="Isabel Caires" loading="lazy"><figcaption>Isabel Caires</figcaption></figure><figure><img src="assets/galeria-2.jpg" alt="Atendimento no espaço" loading="lazy"><figcaption>Atendimento no espaço</figcaption></figure></div><div class="fotos-nota">Fotos reais do Instagram @belkayres.</div></div>
             <div class="steps" id="client-steps"><i class="on"></i><i></i><i></i></div>
 
             <!-- passo 1 -->
